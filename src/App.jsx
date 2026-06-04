@@ -176,11 +176,18 @@ export default function App() {
 
       {/* HERO SECTION */}
       <section id="hero" className="min-h-screen relative flex items-center overflow-hidden">
-        {/* Background Image */}
+        {/* Background Image - Desktop */}
         <div 
-          className="absolute inset-0 bg-cover bg-right md:bg-center bg-no-repeat opacity-[0.85] filter brightness-[1.1] contrast-[1.05]"
+          className="hidden md:block absolute inset-0 bg-cover bg-center bg-no-repeat opacity-[0.85] filter brightness-[1.1] contrast-[1.05]"
           style={{ 
             backgroundImage: `linear-gradient(to bottom, rgba(6,6,6,0.1) 0%, rgba(6,6,6,0.5) 60%, #060606 100%), url('crpped hero background.png')` 
+          }}
+        ></div>
+        {/* Background Image - Mobile */}
+        <div 
+          className="block md:hidden absolute inset-0 bg-cover bg-center bg-no-repeat opacity-[0.85] filter brightness-[1.1] contrast-[1.05]"
+          style={{ 
+            backgroundImage: `linear-gradient(to bottom, rgba(6,6,6,0.1) 0%, rgba(6,6,6,0.5) 60%, #060606 100%), url('Mobileherobackground.png')` 
           }}
         ></div>
         
