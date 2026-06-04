@@ -185,7 +185,7 @@ export default function App() {
         ></div>
         {/* Background Image - Mobile */}
         <div 
-          className="block md:hidden absolute inset-0 bg-cover bg-center bg-no-repeat opacity-[0.85] filter brightness-[1.1] contrast-[1.05]"
+          className="block md:hidden absolute inset-0 bg-cover bg-center bg-no-repeat opacity-[0.85] filter brightness-[0.7] contrast-[1.05]"
           style={{ 
             backgroundImage: `linear-gradient(to bottom, rgba(6,6,6,0.1) 0%, rgba(6,6,6,0.5) 60%, #060606 100%), url('Mobileherobackground.png')` 
           }}
